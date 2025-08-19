@@ -1,0 +1,14 @@
+body{
+color: rgb(168, 0, 84);
+background:black;
+}
+header{
+  border: solid 1px rgb(255, 0, 128);
+  padding:20px;
+  font-size: 35;
+  color:rgb(255, 0, 128)
+}
+
+section{
+  background: rgb(255, 0, 128)
+}
